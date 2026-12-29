@@ -11,7 +11,6 @@ const groups = [
   { title: 'Extract and search', functions: ['sas_scan()', 'sas_substr()', 'sas_find()'], extra: ['sas_countw()', 'sas_anydigit()', 'sas_notdigit()'] },
   { title: 'Clean and transform', functions: ['sas_compress()', 'sas_tranwrd()'], extra: ['sas_strip()', 'sas_trimn()', 'sas_compbl()', 'sas_propcase()', 'sas_translate()', 'sas_lengthn()'] },
   { title: 'Combine values', functions: ['sas_catx()'], extra: ['sas_cats()'] },
-  { title: 'Numeric rounding', functions: [], extra: ['sas_round()'] },
 ];
 const pipeline = `library(stringSAS)
 library(dplyr)
@@ -87,7 +86,7 @@ subjects |>
     </section>
     <section class="section" id="functions">
       <h2>Function reference</h2>
-      <p>Six original functions were introduced in 0.1.0. The repository's 0.2.0 code adds more string utilities and SAS-inspired rounding. Check CRAN for the currently published release.</p>
+      <p>Version 0.2.0 includes 16 character functions. The 10 new functions are marked below.</p>
       <div class="function-list">
         {groups.map(group => <article><h3>{group.title}</h3><div class="tags">{group.functions.map(fn => <code>{fn}</code>)}{group.extra.map(fn => <code class="extra">{fn}<span class="version">0.2.0</span></code>)}</div></article>)}
       </div>
