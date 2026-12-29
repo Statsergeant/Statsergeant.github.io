@@ -30,7 +30,7 @@ const [cx,cy]=curves[0][93]
 <circle cx={cx} cy={cy} r="8" fill="#df5327"/>
 </svg></section>
 <section id="work"><h2>Selected work</h2>
-<article><small>01 / R package</small><div><h3>stringSAS</h3><p>I built this R package to make familiar SAS operations, like extracting a field from a study identifier, easier to use in R.</p></div><div><a href="https://cran.r-project.org/package=stringSAS">CRAN ↗</a><a href="https://github.com/Statsergeant/stringSAS">Source code ↗</a></div></article>
+<article><small>01 / R package</small><div><h3><a href="/projects/stringsas/">stringSAS</a></h3><p>I built this R package to make familiar SAS operations, like extracting a field from a study identifier, easier to use in R.</p></div><div><a href="/projects/stringsas/">Project details →</a><a href="https://cran.r-project.org/package=stringSAS">CRAN ↗</a><a href="https://github.com/Statsergeant/stringSAS">Source code ↗</a></div></article>
 <article><small>02 / Dashboard</small><div><h3>Reentry 2030</h3><p>I built a statewide R Shiny dashboard for North Carolina’s Department of Adult Correction to track reentry trends.</p></div><a href="https://ncdac-reentry2030.share.connect.posit.cloud/">View dashboard ↗</a></article></section>
 {posts.length>0 && <section id="blog"><h2>Blog</h2>{Object.keys(import.meta.glob('./blog/*.md')).map((path,i)=><p><a href={path.slice(1,-3)}>{posts[i].frontmatter.title}</a></p>)}</section>}
 <section id="about"><h2>About me</h2><p>My name is Geonhyeok Jeong. I go by Geo. Before becoming a statistical programmer, I served as a master sergeant in the Republic of Korea Air Force. I earned my M.S. in Statistics and Operations Research at UNC Chapel Hill.</p></section>
@@ -51,7 +51,7 @@ p{font-size:18px;color:#414f66;line-height:1.55;max-width:680px;margin:12px 0 0}
 .hero p{max-width:455px;font-size:21px;margin:0 0 32px}
 .button{display:inline-block;background:#14213d;color:white;padding:16px 22px;border-radius:30px;margin-right:20px}
 article{display:grid;grid-template-columns:21% 1fr 22%;padding:32px 0;align-items:baseline;border-top:1px solid #bec6d2}
-article a{display:block;text-align:right;line-height:2}
+article a{display:block;text-align:right;line-height:2}article h3 a{display:inline;text-align:inherit;font-weight:inherit;line-height:inherit;margin:0}
 #about,#blog,footer{border-top:1px solid #bec6d2}#about,#blog{padding:58px 0}
 @media(max-width:780px){.hero,article{grid-template-columns:1fr;gap:20px}.hero svg{max-width:400px;justify-self:center}article a{text-align:left;display:inline-block;margin-right:16px}header,footer{flex-wrap:wrap;gap:20px}nav{gap:18px}.hero p{font-size:18px}.button{margin-right:8px;padding:14px 16px}}
 </style>
